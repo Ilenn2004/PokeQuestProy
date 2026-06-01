@@ -1,0 +1,20 @@
+# pokequest/.gitignore  (raíz)
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.suo
+*.swp
+*.sln
+
+# Credenciales y secretos
+.env
+.env.local
+.env.*.local
+*.pem
+*.key

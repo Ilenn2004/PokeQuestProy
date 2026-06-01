@@ -1,0 +1,29 @@
+# backend/.gitignore
+
+# Entorno virtual
+venv/
+
+# Variables de entorno 
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Django
+#precaucion - db.sqlite3 no usado
+db.sqlite3 
+media/
+staticfiles/
+
+# Testing
+.coverage
+htmlcov/
+
+# Node (no debería haber, pero por si acaso)
+node_modules/
+package-lock.json
